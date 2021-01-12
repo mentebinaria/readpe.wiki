@@ -14,3 +14,5 @@
 - [Disassembling](Usage#disassembling)
 
 [FAQ](FAQ)
+
+[Changelog](Changelog)
