@@ -2,10 +2,12 @@
 
 Totally unexpected new release mainly to help package maintainers update their binaries.
 
+* peldd: new tool to check library dependencies from PE files.
+
 ## pev 0.80 (January 7, 2017)
 * Now the -V switch is used by all pev programs to show their version numbers.
 * pehash: Now the hash of the whole file is shown by default (-c option).
-* pestr: --net option removed (we may readd this in the future).
+* pestr: --net option removed (we may readd this in the future). This also removed PCRE dependency.
 * udis86 updated to version 1.7.2.
 * Basic plugins support.
 * cpload: new tool for CPL file debugging (Windows only).
