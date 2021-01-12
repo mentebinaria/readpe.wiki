@@ -13,6 +13,8 @@
 - [Analyzing suspicious files](Usage#analyzing-suspicious-files)
 - [Disassembling](Usage#disassembling)
 
+[Tools list]Tools-list)
+
 [FAQ](FAQ)
 
 [Changelog](Changelog)
