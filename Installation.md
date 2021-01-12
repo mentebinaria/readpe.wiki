@@ -1,5 +1,3 @@
-# Installation
-
 ## Downloading and running pre-compiled binaries
 
 ### Windows
