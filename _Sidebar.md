@@ -11,5 +11,6 @@
 - [Imported functions](Usage#imported-functions)
 - [Comparing PE pieces](Usage#comparing-pe-pieces)
 - [Analyzing suspicious files](Usage#analyzing-suspicious-files)
+- [Disassembling](Usage#disassembling)
 
 [FAQ](FAQ)
