@@ -1,4 +1,4 @@
-## Viewing PE headers and sections information
+## Viewing PE file and section headers
 
 `readpe` is the right tool for parsing PE files without infer anything regarding its fields and values. Using `readpe` you can see all basic PE file information. For example, in order to see the Optional Header, you could run:
 
