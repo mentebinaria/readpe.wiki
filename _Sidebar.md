@@ -1,7 +1,9 @@
+# Content
+
 [Home](Home)
 
 [Installation](Installation)
 
-[Usage2](Usage)
+[Usage](Usage)
 
 
