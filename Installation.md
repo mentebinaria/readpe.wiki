@@ -4,7 +4,7 @@
 
 ### Windows
 
-Go to [releases](https://github.com/merces/pev/releases) page, download and extract the latest `pev-x.xx-win.zip` package.
+Go to [releases](https://github.com/merces/pev/releases) page, download the latest `pev-x.xx-win.zip` package, extract it and double click the `run.bat` script.
 
 ### Linux
 
