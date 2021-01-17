@@ -10,7 +10,7 @@ Totally unexpected new release mainly to help package maintainers update their b
 
 **Improvements**
 
-* Added support for OpenSSL 1.1 - [53eb494](https://github.com/merces/pev/commit/53eb494baf2b1132d27f73da079f4226157f6381), [98f5f22](https://github.com/merces/pev/commit/98f5f22f91f02821be1604bbce61efb45f7e3696), [3fc1d6a](https://github.com/merces/pev/commit/3fc1d6ac863cfb596e8e9263e03871aec8c00d22)
+* Added support for OpenSSL 1.1 - [53eb494](https://github.com/merces/pev/commit/53eb494baf2b1132d27f73da079f4226157f6381), [3fc1d6a](https://github.com/merces/pev/commit/3fc1d6ac863cfb596e8e9263e03871aec8c00d22)
 * peres: New resources directory parser, which has been moved to [libpe](https://github.com/merces/libpe) - [7bbe21e](https://github.com/merces/pev/commit/7bbe21e1ebd98a60434dd051c6a0a3ff347267fa)
 * readpe: exported function now displays Address and Name - [1c281cc](https://github.com/merces/pev/commit/1c281cc58c6fcb92fdd0b10fb2fa6a74cb3084af)
 * readpe: imported function now displays Hint and Name - [79eb2f4](https://github.com/merces/pev/commit/79eb2f42c29b2dda9e036944995c2925b5339454)
