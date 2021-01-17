@@ -4,6 +4,7 @@ Totally unexpected new release mainly to help package maintainers update their b
 
 * peldd: new tool to check library dependencies from PE files.
 * Added support for OpenSSL 1.1.
+* peres: able to extract and restore icons from resources.
 
 ## pev 0.80 (January 7, 2017)
 * Now the -V switch is used by all pev programs to show their version numbers.
