@@ -2,13 +2,22 @@
 
 Totally unexpected new release mainly to help package maintainers update their binaries.
 
-new features
-fixes
+**New features**
 
+* peldd: new tool to check library dependencies from PE files - [5988ec3](https://github.com/merces/pev/commit/5988ec3e529d2ff995e2e875eac23066b056478d)
+* peres: be able to extract and restore icons from resources - [465cd8b](https://github.com/merces/pev/commit/465cd8b1e93a3c08c0a216dcf2be32d2385fc86d)
+* peres: print both file and product versions - [097aa54](https://github.com/merces/pev/commit/097aa547a7a2ece973e28343f94cb346e3b2a52f)
+
+**Improvements**
 
 * Added support for OpenSSL 1.1 - [53eb494](https://github.com/merces/pev/commit/53eb494baf2b1132d27f73da079f4226157f6381), [98f5f22](https://github.com/merces/pev/commit/98f5f22f91f02821be1604bbce61efb45f7e3696), [3fc1d6a](https://github.com/merces/pev/commit/3fc1d6ac863cfb596e8e9263e03871aec8c00d22)
-* peres: be able to extract and restore icons from resources - [465cd8b](https://github.com/merces/pev/commit/465cd8b1e93a3c08c0a216dcf2be32d2385fc86d)
 * peres: New resources directory parser, which has been moved to [libpe](https://github.com/merces/libpe) - [7bbe21e](https://github.com/merces/pev/commit/7bbe21e1ebd98a60434dd051c6a0a3ff347267fa)
+* readpe: exported function now displays Address and Name - [1c281cc](https://github.com/merces/pev/commit/1c281cc58c6fcb92fdd0b10fb2fa6a74cb3084af)
+* readpe: imported function now displays Hint and Name - [79eb2f4](https://github.com/merces/pev/commit/79eb2f42c29b2dda9e036944995c2925b5339454)
+* readpe: section output renamed and rearranged according to PE specification - [b1225c3](https://github.com/merces/pev/commit/b1225c3e6a83689cb0c508498403fd72f425bd88)
+
+**Fixes**
+
 * output/json: properly escape controle codes - [7bf8408](https://github.com/merces/pev/commit/7bf84087b0fe0be504868fecd84a9baa53e58c0c)
 * pehash: multiple security fixes - [6bdd07c](https://github.com/merces/pev/commit/6bdd07c8d851a0d7ef384954bf2086803af33df7), [2554a25](https://github.com/merces/pev/commit/2554a2594c84934d9e248bc1659b4182886f1010), [6b35131](https://github.com/merces/pev/commit/6b351318bb1da44a0177a5d7f5a8b3985be9a159), [7d2a3ab](https://github.com/merces/pev/commit/7d2a3ab1111870a51e3a6f24277eb67114ee67c5)
 * fix multiple memory leaks [c5ef893](https://github.com/merces/pev/commit/c5ef893a6041d09c2281d3efd48d25b53a6c5d4e), [339ce93](https://github.com/merces/pev/commit/339ce93c0da738b36ccf948318c1f31c6f0266e2), [36b64dc](https://github.com/merces/pev/commit/36b64dcb91c707cab5435c491d68d0fc7660523e) 
@@ -16,15 +25,11 @@ fixes
 * readpe: check if timestamp is valid - [8197055](https://github.com/merces/pev/commit/8197055a4bf9b896bed9dbd0529c3af06a555d5e)
 * pepack: remove bad packer signatures - [9b12602](https://github.com/merces/pev/commit/9b126028bfb5b3977163f5584faca0cdd771a6dc), [c3a184d](https://github.com/merces/pev/commit/c3a184da28f585b395bebfdb82ea17417ea472b5)
 * readpe: fixed ordinal to name resolution in print_exports - [228dcc4](https://github.com/merces/pev/commit/228dcc43f9039f7791706db67b0c80d3d6654e90)
-* readpe: exported function now displays Address and Name - [1c281cc](https://github.com/merces/pev/commit/1c281cc58c6fcb92fdd0b10fb2fa6a74cb3084af)
-* readpe: imported function now displays Hint and Name - [79eb2f4](https://github.com/merces/pev/commit/79eb2f42c29b2dda9e036944995c2925b5339454)
 * output/json: fix invalid JSON output - [9c08465](https://github.com/merces/pev/commit/9c0846517442e6cfada0fd8133cddf7c0548f727)
 * readpe: non-existent and/or non-mapped characteristic names were causing invalid JSON output - [aacb2aa](https://github.com/merces/pev/commit/aacb2aafda622955ac03b012ae763c89c98b74a2)
-* readpe: fix output of section size. Large values were printed as  negative due to the improper format specifier - [01286d0](https://github.com/merces/pev/commit/01286d04aca76536372ea173c824875846b5691b)
+* readpe: fix output of section size. Large values were printed as negative due to the improper format specifier - [01286d0](https://github.com/merces/pev/commit/01286d04aca76536372ea173c824875846b5691b)
 * readpe: properly read section names - [e137329](https://github.com/merces/pev/commit/e1373299b15ffbd1f542a875b55057f4c20da20b)
-* readpe: section output renamed and rearranged according to PE specification - [b1225c3](https://github.com/merces/pev/commit/b1225c3e6a83689cb0c508498403fd72f425bd88)
 * packaging: fix ZIP file creation using newer versions of Cygwin - [eecc98d](https://github.com/merces/pev/commit/eecc98d56196b4c266964cdd831360508e261b1d)
-* peres: print both file and product versions - [097aa54](https://github.com/merces/pev/commit/097aa547a7a2ece973e28343f94cb346e3b2a52f)
 * fix binary garbage on stderr when open() fails - [#111](https://github.com/merces/pev/issues/111)
 
 
