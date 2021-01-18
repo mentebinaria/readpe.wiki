@@ -7,13 +7,13 @@ Totally unexpected new release mainly to help package maintainers update their b
 * peldd: new tool to check library dependencies from PE files - [5988ec3](https://github.com/merces/pev/commit/5988ec3e529d2ff995e2e875eac23066b056478d)
 * peres: be able to extract and restore icons from resources - [465cd8b](https://github.com/merces/pev/commit/465cd8b1e93a3c08c0a216dcf2be32d2385fc86d)
 * peres: print both file and product versions - [097aa54](https://github.com/merces/pev/commit/097aa547a7a2ece973e28343f94cb346e3b2a52f)
+* readpe: exported function now displays Address and Name - [1c281cc](https://github.com/merces/pev/commit/1c281cc58c6fcb92fdd0b10fb2fa6a74cb3084af)
+* readpe: imported function now displays Hint and Name - [79eb2f4](https://github.com/merces/pev/commit/79eb2f42c29b2dda9e036944995c2925b5339454)
 
 **Improvements**
 
 * Added support for OpenSSL 1.1 - [53eb494](https://github.com/merces/pev/commit/53eb494baf2b1132d27f73da079f4226157f6381), [3fc1d6a](https://github.com/merces/pev/commit/3fc1d6ac863cfb596e8e9263e03871aec8c00d22)
 * peres: New resources directory parser, which has been moved to [libpe](https://github.com/merces/libpe) - [7bbe21e](https://github.com/merces/pev/commit/7bbe21e1ebd98a60434dd051c6a0a3ff347267fa)
-* readpe: exported function now displays Address and Name - [1c281cc](https://github.com/merces/pev/commit/1c281cc58c6fcb92fdd0b10fb2fa6a74cb3084af)
-* readpe: imported function now displays Hint and Name - [79eb2f4](https://github.com/merces/pev/commit/79eb2f42c29b2dda9e036944995c2925b5339454)
 * readpe: section output renamed and rearranged according to PE specification - [b1225c3](https://github.com/merces/pev/commit/b1225c3e6a83689cb0c508498403fd72f425bd88)
 
 **Fixes**
